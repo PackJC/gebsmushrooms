@@ -127,11 +127,9 @@ Geb's Animals, Plants and Mushrooms used to be one mod, **Geb's Flora & Fauna**.
 - Geb, creator and author
 - The DayZ community for reporting bugs and inspiration throughout the life of the mod
 
-
 ## Support
 
 If you like this project and think it has improved your server in any way, consider contributing! We are always looking for help with ideas, new models, and any monetary support that can help improve the mod. Open a ticket in the [Discord](https://discord.gg/G8uSGZ8yyf) to discuss how you can contribute, or report a bug on [GitHub](https://github.com/PackJC/gebsmushrooms/issues).
-
 
 ## License
 

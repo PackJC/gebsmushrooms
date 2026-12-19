@@ -17,9 +17,7 @@ class CfgPatches
 
 /*
 
-
 	Mycology
-
 
 */
 class FoodAnimationSources;
